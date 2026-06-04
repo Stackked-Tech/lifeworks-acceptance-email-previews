@@ -237,15 +237,11 @@ const cards = order.map((token) => {
 }).join("\n");
 
 const banner = `
-  <div style="max-width:640px;margin:0 auto 16px;background:#fff7ed;border:1px solid #f5c98a;border-radius:14px;padding:18px 22px;font-size:13px;line-height:1.7;color:#7c3a05;">
-    <div style="font-weight:800;font-size:14px;margin-bottom:8px;">❓ One open question for the team</div>
-    <div><strong>First Baptist Orlando — which address is correct?</strong> The email currently shows the acceptance letter's <em>3125 Bruton Blvd, “First Embrace” (First Orlando Campus)</em>, but our Salesforce mapping has <em>3000 S. John Young Pkwy</em>. Please confirm which one applicants should see.</div>
-  </div>
   <div style="max-width:640px;margin:0 auto 16px;background:#e7f9f3;border:1px solid #aee9d5;border-radius:14px;padding:16px 22px;font-size:13px;line-height:1.7;color:#0b5e45;">
-    <div style="font-weight:800;font-size:14px;margin-bottom:6px;">✅ Confirmed</div>
+    <div style="font-weight:800;font-size:14px;margin-bottom:6px;">✅ All details confirmed — ready for your review</div>
     <ul style="margin:0;padding-left:20px;">
-      <li>Semester: <strong>${SEMESTER.label}</strong> · class dates &amp; orientation date as shown.</li>
-      <li>Reeves location address: <strong>1100 N Fern Creek Ave, Orlando</strong>.</li>
+      <li>Semester: <strong>${SEMESTER.label}</strong> · class days/times, dates &amp; orientation date as shown per location.</li>
+      <li>Location addresses confirmed — incl. <strong>First Baptist Orlando → 3125 Bruton Blvd (the class site)</strong> and Reeves → 1100 N Fern Creek Ave, Orlando.</li>
       <li>PSA signatures &amp; contact info (Carrie &amp; SaReeta) and the Jobs Partnership logo.</li>
     </ul>
   </div>
